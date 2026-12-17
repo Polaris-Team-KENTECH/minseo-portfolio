@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta name="description" content="Minseo Kang — AI researcher and software developer at KENTECH. Research, selected projects, and awards.">
+  <title>Minseo Kang — AI Research & Software</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="Minseo Kang home"><span class="brand-mark">mk<span>.</span></span><span>MINSEO KANG</span></a>
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><span></span><span></span></button>
+      <nav id="navigation" class="navigation" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#awards">Awards</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow hero-kicker"><span class="signal-dot"></span> KENTECH · ENERGY ENGINEERING</p>
+        <h1>Building AI<br>that <em>matters.</em></h1>
+        <p class="hero-intro">Hi, I'm <strong>Minseo Kang</strong> (강민서), an AI researcher and software developer exploring trustworthy intelligence and technology for social impact.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="https://github.com/minecode0606" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-location"><span aria-hidden="true">●</span> Based in Naju, South Korea</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-top"><span>INTELLIGENCE / IN MOTION</span><span>MK</span></div>
+        <canvas id="network-canvas" width="640" height="480"></canvas>
+        <div class="art-bottom"><span>LEARNING · PERCEPTION · ACTION</span><span class="art-indicator"><i></i> <i></i> <i></i></span></div>
+      </div>
+    </section>
+
+    <div class="section-shell identity-bar">
+      <div><span class="micro">CURRENTLY</span><strong>Korea Institute of Energy Technology</strong></div>
+      <div><span class="micro">FOCUS</span><strong>Trustworthy AI &amp; Robotics</strong></div>
+      <div><span class="micro">VALUES</span><strong>Curiosity · Rigor · Impact</strong></div>
+    </div>
+
+    <section class="section-shell content-section about" id="about">
+      <div class="section-heading"><span class="eyebrow">ABOUT</span><h2>Curiosity meets<br>real-world impact.</h2></div>
+      <div class="about-content">
+        <p class="lead">I'm an undergraduate student at KENTECH studying AI and energy engineering, driven by the question of how intelligent systems can make technology more useful, reliable, and accessible.</p>
+        <p>My work spans machine learning, robot learning, and software development. I enjoy connecting ideas from research to practical systems, working with teams, and building projects that solve meaningful problems.</p>
+        <div class="skill-groups">
+          <div><h3>Languages</h3><div class="tags"><span>Python</span><span>JavaScript</span><span>Dart</span></div></div>
+          <div><h3>AI &amp; ML</h3><div class="tags"><span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span></div></div>
+          <div><h3>Software</h3><div class="tags"><span>Django</span><span>FastAPI</span><span>Flutter</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="research-band" id="research">
+      <div class="section-shell content-section">
+        <div class="research-heading"><div class="section-heading"><span class="eyebrow">RESEARCH INTERESTS</span><h2>Reliable intelligence,<br>from signals to actions.</h2></div><p>Exploring how learning systems can generalize, reason, and interact with the physical world.</p></div>
+        <div class="research-grid">
+          <article class="research-card" data-tone="green"><div class="research-icon trust-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h3>Trustworthy AI</h3><p>Investigating model robustness, interpretability, and generalization under changing inputs and limited data.</p></article>
+          <article class="research-card" data-tone="blue"><div class="research-icon robot-icon" aria-hidden="true"><i></i><i></i><i></i></div><h3>Physical AI &amp; Robotics</h3><p>Exploring vision-language-action systems, hierarchical planning, and robust robot policy execution.</p></article>
+          <article class="research-card" data-tone="amber"><div class="research-icon wave-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h3>Wireless Sensing</h3><p>Learning from Wi-Fi channel state information for sensing and localization across different environments.</p></article>
+        </div>
+      </div>
+    </section>
+    
+    <section class="section-shell content-section projects" id="projects">
+      <div class="section-heading projects-heading"><div><span class="eyebrow">SELECTED WORK</span><h2>Ideas, built.</h2></div><p>Explore my research and software projects by topic.</p></div>
+      <div class="project-toolbar">
+        <div id="category-filters" class="filter-list" role="group" aria-label="Filter projects by category">
+          <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button type="button" data-filter="research" aria-pressed="false">Research</button>
+          <button type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+          <button type="button" data-filter="software" aria-pressed="false">Software</button>
+        </div>
+        <label class="search-box"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">Search projects</span><input type="search" id="project-search" placeholder="Search projects…" autocomplete="off"></label>
+      </div>
+      <p class="results-count" id="results-count" role="status" aria-live="polite">5 projects</p>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card featured" data-category="research ai" data-search="crossvpo robotics vlm vla preference optimization python libero">
+          <div class="project-visual visual-cross" aria-hidden="true"><div class="cross-diagram"><div class="diagram-top">VLM</div><div class="diagram-branches"></div><div class="diagram-row"><span>VLA A</span><span>VLA B</span><span>VLA C</span></div></div><span class="visual-caption">CROSS-MODEL GENERALIZATION</span></div>
+          <div class="project-content"><div class="project-meta"><span>RESEARCH</span><span>2026 · Ongoing</span></div><h3>CrossVPO</h3><p>Exploring cross-VLA preference differences and whether high-level robotic planning can generalize across low-level vision-language-action policies.</p><div class="tags"><span>Python</span><span>VLA</span><span>LIBERO</span></div><a class="project-link" href="https://github.com/minecode0606/CrossVPO" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card featured" data-category="research ai" data-search="pulsewave wifi csi channel state information localization sensing sim-to-real polaris pytorch">
+          <div class="project-visual visual-pulse" aria-hidden="true"><div class="pulse-pattern"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="visual-caption">WIRELESS / PERCEPTION</span></div>
+          <div class="project-content"><div class="project-meta"><span>AI RESEARCH</span><span>2026 · Team Polaris</span></div><h3>PulseWave</h3><p>A Wi-Fi CSI-based sensing and localization research project exploring domain adaptation from simulated signals to real environments.</p><div class="tags"><span>PyTorch</span><span>Wi-Fi CSI</span><span>Sim-to-Real</span></div><a class="project-link" href="https://github.com/Polaris-Team-KENTECH/PulseWave" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card" data-category="software ai" data-search="kensekai visual novel game kentech python interactive storytelling">
+          <div class="project-visual visual-kensekai" aria-hidden="true"><div class="novel-window"><span class="novel-header">KENSEKAI <span>● ● ●</span></span><div class="novel-lines"><i></i><i></i><i></i></div><div class="novel-dialogue">Your story begins here. <span>▶</span></div></div><span class="visual-caption">INTERACTIVE STORYTELLING</span></div>
+          <div class="project-content"><div class="project-meta"><span>SOFTWARE</span><span>2026</span></div><h3>KENSEKAI</h3><p>A KENTECH-themed visual novel that explores creative storytelling through an interactive software experience.</p><div class="tags"><span>Python</span><span>Visual Novel</span></div><a class="project-link" href="https://github.com/minecode0606/KENSEKAI" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card" data-category="ai software" data-search="seatcom model ist tech it arena hackathon python team">
+          <div class="project-visual visual-seat" aria-hidden="true"><div class="seat-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="visual-caption">2026 IT ARENA</span></div>
+          <div class="project-content"><div class="project-meta"><span>HACKATHON</span><span>2026</span></div><h3>SeatCom</h3><p>A team project developed for the 2026 IST-TECH IT Arena Hackathon.</p><div class="tags"><span>Python</span><span>AI</span></div><a class="project-link" href="https://github.com/minecode0606/2026-IST-TECH-SeatCom-Model" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card" data-category="ai software" data-search="ttaprio education ai accessibility learning assignments educational inequality frontier challenge">
+          <div class="project-visual visual-education" aria-hidden="true"><div class="paper-stack"><div></div><div></div><div><b>AI</b><i></i><i></i><i></i></div></div><span class="visual-caption">AI FOR EDUCATION</span></div>
+          <div class="project-content"><div class="project-meta"><span>SOCIAL IMPACT</span><span>2023</span></div><h3>ttaprio</h3><p>An AI-assisted school assignment support service created to help address educational inequality caused by differences in access to private tutoring.</p><div class="tags"><span>AI</span><span>Education</span></div><a class="project-link" href="https://github.com/minecode0606/ttaprio" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+      <div id="empty-state" class="empty-state" hidden><h3>No matching projects.</h3><p>Try another search or reset the filters.</p><button class="button secondary" id="reset-filters" type="button">Reset filters</button></div>
+      <a class="all-repos" href="https://github.com/minecode0606?tab=repositories" target="_blank" rel="noopener noreferrer">Browse all repositories on GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="section-shell content-section honors" id="awards">
+      <div class="section-heading"><span class="eyebrow">RECOGNITION</span><h2>Awards &amp; honors.</h2><p>Milestones from research, science, and AI competitions.</p></div>
+      <div class="award-list">
+        <article class="award"><div class="award-year">2026</div><div><h3>Samsung Humantech Paper Award</h3><p>32nd Edition</p></div><span class="medal bronze">Bronze Prize</span></article>
+        <article class="award"><div class="award-year">2026</div><div><h3>National AI Rookie Competition</h3><p>Team Polaris</p></div><span class="medal distinction">TTA President's Award</span></article>
+        <article class="award"><div class="award-year">2024</div><div><h3>Hanwha Science Challenge</h3></div><span class="medal bronze">Bronze Prize</span></article>
+        <article class="award"><div class="award-year">2024</div><div><h3>POSCO DX AI Youth Challenge</h3><p>POSCO DX President's Award</p></div><span class="medal silver">2nd Place</span></article>
+        <article class="award"><div class="award-year">2023</div><div><h3>National Youth AI Frontier Challenge</h3><p>Mayor of Gwangju Award · Microsoft President's Award (Special Prize)</p></div><span class="medal gold">Grand Prize</span></article>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contact">
+      <div class="section-shell contact-inner"><div><span class="eyebrow">GET IN TOUCH</span><h2>Let's build<br>something meaningful<span>.</span></h2><p>Interested in AI research, software, or collaborating on a project? I'd love to connect.</p></div>
+        <div class="contact-links"><a href="mailto:minseeoh@kentech.ac.kr"><span><small>EMAIL</small>minseeoh@kentech.ac.kr</span><b aria-hidden="true">↗</b></a><a href="https://github.com/minecode0606" target="_blank" rel="noopener noreferrer"><span><small>GITHUB</small>@minecode0606</span><b aria-hidden="true">↗</b></a><button type="button" id="copy-email" class="copy-button">Copy email address <span aria-hidden="true">⎘</span></button><span id="copy-status" role="status" class="copy-status" aria-live="polite"></span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="section-shell site-footer"><span>© 2026 Minseo Kang</span><span>Built with purpose, one project at a time.</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
